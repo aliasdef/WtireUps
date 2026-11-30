@@ -1,4 +1,4 @@
-TryHackMe CTF Writeups
+HackTheBox CTF Writeups
 
 Hello every one! Glad to have ya here! 👋
 
